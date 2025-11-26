@@ -7,7 +7,6 @@ body{
     font-size: 16px;
     display: flex;
     flex-direction: column;
-
 }
 html{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -23,7 +22,6 @@ menu{
     justify-content: space-around;
     align-items: center;
     padding: 9px;
-    
 }
 menu ul{
     display: flex;
@@ -49,4 +47,47 @@ input{
 .left{
     color: azure;
     font-size: 21px;
+}
+
+
+@media (max-width: 768px) {
+    menu{
+        padding: 12px;
+    }
+
+    menu ul li a{
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .left{
+        font-size: 18px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    menu{
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    menu ul{
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        gap: 10px;
+    }
+
+    menu ul li a{
+        padding: 12px 20px;
+        font-size: 14px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .left{
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
 }
